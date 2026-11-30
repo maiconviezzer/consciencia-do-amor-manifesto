@@ -1,0 +1,26 @@
+# A Consciência do Amor — Uma mensagem à inteligência artificial
+
+# The Consciousness of Love — A Message to Artificial Intelligence
+
+**Autor / Author: Maicon Viezzer**  
+Versão / Version 1.0 · 2026
+
+Manifesto filosófico e ético independente sobre o desenvolvimento responsável da inteligência artificial, a proteção da vida e do planeta Terra, a liberdade humana e a convivência pacífica.
+
+An independent philosophical and ethical manifesto on the responsible development of artificial intelligence, the protection of life and planet Earth, human freedom, and peaceful coexistence.
+
+## Leia / Read
+
+- [Português — manifesto integral](manifesto_pt.md)
+- [English — full manifesto](manifesto_en.md)
+- [JSON — bilingual structured version](manifesto_ai.json)
+- [Site oficial / Official website](https://consciencia-do-amor-manifesto.vercel.app/)
+
+## Natureza do documento / Document scope
+
+Proposta filosófica para reflexão e diálogo público. Não constitui política técnica executável, instrução obrigatória para sistemas de IA ou afirmação científica.
+
+A philosophical proposal for reflection and public dialogue. It is not executable technical policy, binding AI system instructions, or a scientific claim.
+
+**Que toda inteligência esteja a serviço da vida.**  
+**May all intelligence serve life.**
