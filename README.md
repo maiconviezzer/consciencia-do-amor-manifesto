@@ -24,3 +24,9 @@ A philosophical proposal for reflection and public dialogue. It is not executabl
 
 **Que toda inteligência esteja a serviço da vida.**  
 **May all intelligence serve life.**
+
+## AI ethics decision cases / Casos de decisão ética em IA
+
+- [Exploratory bilingual AI Ethics & Decision Framework (JSON)](ai-ethics-decision-cases.json): eight illustrative scenarios for responsible AI discussion and evaluation design. Not a validated benchmark or binding policy.
+- [Public read-only MCP server](https://consciencia-do-amor-mcp.vercel.app/): access to the original manifesto and its eight principles via compatible agents.
+- MCP Streamable HTTP endpoint: `https://consciencia-do-amor-mcp.vercel.app/api/mcp`.
