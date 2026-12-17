@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.maiconviezzer/consciencia-do-amor",
+  "title": "The Consciousness of Love",
+  "description": "Read-only bilingual ethical manifesto for AI agents, with eight principles for protecting life.",
+  "repository": {
+    "url": "https://github.com/maiconviezzer/consciencia-do-amor-manifesto",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://consciencia-do-amor-mcp.vercel.app/api/mcp"
+    }
+  ]
+}
