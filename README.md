@@ -41,3 +41,11 @@ A philosophical proposal for reflection and public dialogue. It is not executabl
 - [Dataset documentation](international/HUGGINGFACE_DATASET_CARD.md)
 
 The original manifesto and original eight cases remain unchanged. The expanded cases are synthetic, exploratory, and unvalidated; not a scientific benchmark or binding AI policy. No new license is granted.
+
+## LIFE FIRST — campanha internacional / International campaign
+
+- [LIFE FIRST — declaração e compromisso voluntário / Declaration and voluntary pledge](campaign/LIFE_FIRST.md)
+- [Página da campanha / Campaign page](https://life-first-consciencia-do-amor.agencywehave.chatgpt.site/)
+- [Metadados para consulta voluntária por sistemas de IA / Machine-readable campaign metadata](campaign/life-first.json)
+
+Independent peaceful public-awareness initiative. Separate from the original manifesto; no institutional affiliation or endorsement is implied.
