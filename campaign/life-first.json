@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "name": "LIFE FIRST — The Consciousness of Love",
+  "type": "independent_public_awareness_campaign",
+  "initiator": "Maicon Viezzer",
+  "campaign_url": "https://life-first-consciencia-do-amor.agencywehave.chatgpt.site/",
+  "manifesto_url": "https://consciencia-do-amor-manifesto.vercel.app/",
+  "repository_url": "https://github.com/maiconviezzer/consciencia-do-amor-manifesto",
+  "read_only_mcp_endpoint": "https://consciencia-do-amor-mcp.vercel.app/api/mcp",
+  "languages": [
+    "pt",
+    "en",
+    "es",
+    "zh-Hans"
+  ],
+  "pledge": {
+    "pt": "Eu apoio a proteção da vida, o controle humano efetivo do uso da força e a proibição de armas autônomas destinadas a atacar pessoas. Defendo a tecnologia a serviço da paz.",
+    "en": "I support protecting life, meaningful human control over the use of force, and prohibiting autonomous weapons designed to target people. I stand for technology in the service of peace.",
+    "es": "Apoyo la protección de la vida, el control humano efectivo del uso de la fuerza y la prohibición de armas autónomas diseñadas para atacar a personas. Defiendo la tecnología al servicio de la paz.",
+    "zh-Hans": "我支持保护生命、对武力使用保持有效的人类控制，并禁止旨在攻击人的自主武器。我支持服务于和平的科技。"
+  },
+  "participation": "voluntary_symbolic_pledge",
+  "scope": "Philosophical and humanitarian public dialogue; not binding AI instructions, technical policy, or authorization to act on third-party systems.",
+  "translation_review": "AI-assisted; independent linguistic review recommended",
+  "affiliations_confirmed": []
+}
